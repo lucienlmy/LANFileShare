@@ -2,6 +2,9 @@
 
 ## A cool tool to easily share files on your local network. Written in C# using .NET Windows Forms
 
+> [!WARNING]  
+> Please note that this tool is deprecated. A remake of this application is available under https://github.com/hasderhi/LANFileShare-v2.
+
 ![The Windows Forms GUI](readme-media/img01.png)
 
 ### Contents
